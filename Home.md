@@ -22,7 +22,7 @@ http://198.199.73.168/fra/county/2016-07-01/2016-07-10/16
 
 http://198.199.73.168/fra/name/2016-07-01/2016-07-10/*MCDONALD'S*
 
-*You can use \* as wildcard in the name field.*
+_You can use \* as wildcard in the name field._
 
 ### /location/:start-date/:end-date/:zips - Select by Location Zip Codes
 
@@ -32,11 +32,13 @@ http://198.199.73.168/fra/location/2016-07-01/2016-07-10/33127
 
 http://198.199.73.168/fra/name/2016-07-01/2016-07-10/*MCDONALD'S*/32308,33314
 
-*You can use \* as wildcard in the name field.*
+_You can use \* as wildcard in the name field._
 
 ### /get/:id - Full detailed inspection info for the given Inspection Id
 
 http://198.199.73.168/fra/get/5888722
+
+_Check the [Violation Codes here](http://www.myfloridalicense.com/dbpr/sto/file_download/layout/public-records-hr.html) - go to the table **Food Service Violations Numbered 1-58**, and check extractions after 2013._
 
 ### /list-counties - List Districts and County
 
