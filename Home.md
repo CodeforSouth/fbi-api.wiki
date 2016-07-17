@@ -1,4 +1,4 @@
-# Florida Restaurant Inspections API?
+# Florida Restaurant Inspections API
 
 It's an API that provides Florida Restaurant Inspections. 
 
