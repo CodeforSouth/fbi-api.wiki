@@ -18,7 +18,7 @@ PS: You can find a great tutorial here: https://www.digitalocean.com/community/t
 
 This is the environment variables used by the application and default value if none is provided:
 
-* PORT: it's the server port, default value: 8080
-* DATABASE_URL: it's the database JDBC address, default value: jdbc:mysql://localhost:3306/cfm_restaurants?user=root
+* PORT: it's the server port, default value: `8080`
+* DATABASE_URL: it's the database JDBC address, default value: `jdbc:mysql://localhost:3306/cfm_restaurants?user=root`
 * PRODUCTION: if it has any value it means it's not in development mode, so the code will have not dev features like hot reload etc. Default value: N/A.
-* CSV_FILES: it's a list of the Florida Restaurant Inspections CSV files, separated by comma, which are loaded every day by 4 am to update the database data with new inspections. Default value: ftp://dbprftp.state.fl.us/pub/llweb/1fdinspi.csv,ftp://dbprftp.state.fl.us/pub/llweb/2fdinspi.csv,ftp://dbprftp.state.fl.us/pub/llweb/3fdinspi.csv,ftp://dbprftp.state.fl.us/pub/llweb/4fdinspi.csv,ftp://dbprftp.state.fl.us/pub/llweb/5fdinspi.csv,ftp://dbprftp.state.fl.us/pub/llweb/6fdinspi.csv,ftp://dbprftp.state.fl.us/pub/llweb/7fdinspi.csv
+* CSV_FILES: it's a list of the Florida Restaurant Inspections CSV files, separated by comma, which are loaded every day by 4 am to update the database data with new inspections. Default value: `ftp://dbprftp.state.fl.us/pub/llweb/1fdinspi.csv,ftp://dbprftp.state.fl.us/pub/llweb/2fdinspi.csv,ftp://dbprftp.state.fl.us/pub/llweb/3fdinspi.csv,ftp://dbprftp.state.fl.us/pub/llweb/4fdinspi.csv,ftp://dbprftp.state.fl.us/pub/llweb/5fdinspi.csv,ftp://dbprftp.state.fl.us/pub/llweb/6fdinspi.csv,ftp://dbprftp.state.fl.us/pub/llweb/7fdinspi.csv`
