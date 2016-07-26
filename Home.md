@@ -4,33 +4,34 @@ It's an API that provides Florida Restaurant Inspections.
 
 ## Endpoints
 
-The start and end dates are mandatory for all the below sections. (The format of dates are always `YYYY-MM-DD`)
+The query parameters for start and end dates are mandatory for all the below sections. 
+(The format of dates are always `YYYY-MM-DD`) 
 
-### /district/:start-date/:end-date/:id - Select by District
+### /district/:id - Select by District
 
-http://198.199.73.168/fra/district/2016-07-01/2016-07-10/D2
+http://198.199.73.168/fra/district/D2?startDate=2016-07-01&endDate=2016-07-10
 
 *Check the [/list-counties](#list-counties---list-districts-and-county) for a list of available districts.*
 
-### /county/:start-date/:end-date/:id - Select by County Number
+### /county/:id - Select by County Number
 
-http://198.199.73.168/fra/county/2016-07-01/2016-07-10/16
+http://198.199.73.168/fra/county/16?startDate=2016-07-01&endDate=2016-07-10
 
 *Check the [/list-counties](#list-counties---list-districts-and-county) for a list of available counties.*
 
 ### /name/start-date/end-date/name - Select by Business Name
 
-http://198.199.73.168/fra/name/2016-07-01/2016-07-10/*MCDONALD'S*
+http://198.199.73.168/fra/name/*MCDONALD'S*?startDate=2016-07-01&endDate=2016-07-10
 
 _You can use \* as wildcard in the name field._
 
-### /location/:start-date/:end-date/:zips - Select by Location Zip Codes
+### /location/:zips - Select by Location Zip Codes
 
-http://198.199.73.168/fra/location/2016-07-01/2016-07-10/33127
+http://198.199.73.168/fra/location/33127?startDate=2016-07-01&endDate=2016-07-10
 
-### /name/:start-date/:end-date/:name/:zips - Select by Business Name and Location Zip Codes
+### /name/:name/:zips - Select by Business Name and Location Zip Codes
 
-http://198.199.73.168/fra/name/2016-07-01/2016-07-10/*MCDONALD'S*/32308,33314
+http://198.199.73.168/fra/name/*MCDONALD'S*/32308,33314?startDate=2016-07-01&endDate=2016-07-10
 
 _You can use \* as wildcard in the name field._
 
