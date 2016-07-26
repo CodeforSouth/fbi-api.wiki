@@ -41,6 +41,11 @@ http://198.199.73.168/fra/inspection/5888722
 
 _Check the [Violation Codes here](http://www.myfloridalicense.com/dbpr/sto/file_download/layout/public-records-hr.html) - go to the table **Food Service Violations Numbered 1-58**, and check extractions after 2013._
 
+Also see the following descriptions:
+* http://www.myfloridalicense.com/dbpr/hr/inspections/FoodHighPriority.html
+* http://www.myfloridalicense.com/dbpr/hr/inspections/FoodIntermediate.html
+* http://www.myfloridalicense.com/dbpr/hr/inspections/FoodBasic.html
+
 ### /list-counties - List Districts and County
 
 http://198.199.73.168/fra/list-counties
