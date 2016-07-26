@@ -19,7 +19,7 @@ http://198.199.73.168/fra/county/16?startDate=2016-07-01&endDate=2016-07-10
 
 *Check the [/list-counties](#list-counties---list-districts-and-county) for a list of available counties.*
 
-### /name/start-date/end-date/name - Select by Business Name
+### /name/:name - Select by Business Name
 
 http://198.199.73.168/fra/name/*MCDONALD'S*?startDate=2016-07-01&endDate=2016-07-10
 
@@ -35,9 +35,9 @@ http://198.199.73.168/fra/name/*MCDONALD'S*/32308,33314?startDate=2016-07-01&end
 
 _You can use \* as wildcard in the name field._
 
-### /get/:id - Full detailed inspection info for the given Inspection Id
+### /inspection/:id - Full detailed inspection info for the given Inspection Id
 
-http://198.199.73.168/fra/get/5888722
+http://198.199.73.168/fra/inspection/5888722
 
 _Check the [Violation Codes here](http://www.myfloridalicense.com/dbpr/sto/file_download/layout/public-records-hr.html) - go to the table **Food Service Violations Numbered 1-58**, and check extractions after 2013._
 
