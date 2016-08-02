@@ -7,35 +7,35 @@ It's an API that provides Florida Restaurant Inspections.
 The query parameters for start and end dates are mandatory for all the below sections. 
 (The format of dates are always `YYYY-MM-DD`) 
 
-### /district/:id - Select by District
+### [GET] /district/:id - Select by District
 
 http://198.199.73.168/fra/district/D2?startDate=2016-07-01&endDate=2016-07-10
 
 *Check the [/list-counties](#list-counties---list-districts-and-county) for a list of available districts.*
 
-### /county/:id - Select by County Number
+### [GET] /county/:id - Select by County Number
 
 http://198.199.73.168/fra/county/16?startDate=2016-07-01&endDate=2016-07-10
 
 *Check the [/list-counties](#list-counties---list-districts-and-county) for a list of available counties.*
 
-### /name/:name - Select by Business Name
+### [GET] /name/:name - Select by Business Name
 
 http://198.199.73.168/fra/name/*MCDONALD'S*?startDate=2016-07-01&endDate=2016-07-10
 
 _You can use \* as wildcard in the name field._
 
-### /location/:zips - Select by Location Zip Codes
+### [GET] /location/:zips - Select by Location Zip Codes
 
 http://198.199.73.168/fra/location/33127?startDate=2016-07-01&endDate=2016-07-10
 
-### /name/:name/:zips - Select by Business Name and Location Zip Codes
+### [GET] /name/:name/:zips - Select by Business Name and Location Zip Codes
 
 http://198.199.73.168/fra/name/*MCDONALD'S*/32308,33314?startDate=2016-07-01&endDate=2016-07-10
 
 _You can use \* as wildcard in the name field._
 
-### /inspection/:id - Full detailed inspection info for the given Inspection Id
+### [GET] /inspection/:id - Full detailed inspection info for the given Inspection Id
 
 http://198.199.73.168/fra/inspection/5888722
 
@@ -46,7 +46,7 @@ Also see the following descriptions:
 * http://www.myfloridalicense.com/dbpr/hr/inspections/FoodIntermediate.html
 * http://www.myfloridalicense.com/dbpr/hr/inspections/FoodBasic.html
 
-### /list-counties - List Districts and County
+### [GET] /list-counties - List Districts and County
 
 http://198.199.73.168/fra/list-counties
 
