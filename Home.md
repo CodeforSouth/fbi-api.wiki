@@ -11,13 +11,18 @@ The query parameters for start and end dates are mandatory for all the below sec
 
 http://198.199.73.168/fra/district/D2?startDate=2016-07-01&endDate=2016-07-10
 
-*Check the [/list-counties](#list-counties---list-districts-and-county) for a list of available districts.*
+*Check the [/list-counties](#list-counties---list-districts-and-county) for a list of available districts.* As of August, 2016, Miami-Dade and Monroe County has a `district` value of `D1` while Broward and West Palm Beach has a `district` value of `D2`.
 
 ### [GET] /county/:id - Select by County Number
 
 http://198.199.73.168/fra/county/16?startDate=2016-07-01&endDate=2016-07-10
 
-*Check the [/list-counties](#list-counties---list-districts-and-county) for a list of available counties.*
+*Check the [/list-counties](#list-counties---list-districts-and-county) for a list of available counties.* As of August, 2016 the following `countynumber` values are assigned to these South Florida counties:
+
+* Miami-Dade (listed as `Dade`): 23
+* Monroe: 54
+* Broward: 16
+* Palm Beach: 60
 
 ### [GET] /name/:name - Select by Business Name
 
