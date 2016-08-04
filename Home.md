@@ -34,6 +34,8 @@ _You can use \* as wildcard in the name field._
 
 http://198.199.73.168/fra/location/33127?startDate=2016-07-01&endDate=2016-07-10
 
+Separate multiple zip codes with a comma (see example below)
+
 ### [GET] /name/:name/:zips - Select by Business Name and Location Zip Codes
 
 http://198.199.73.168/fra/name/*MCDONALD'S*/32308,33314?startDate=2016-07-01&endDate=2016-07-10
