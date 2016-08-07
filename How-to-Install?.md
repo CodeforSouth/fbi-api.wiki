@@ -9,8 +9,8 @@ Follow the below instructions if you want to install the application in your loc
 1. Install Leiningen (it's the Clojure dependencies manager): http://leiningen.org/
 1. Clone the repo: `git clone https://github.com/Code-for-Miami/restaurant-inspections-api.git`
 1. Now you run the following command to go to the repo folder and compile the project: `cd restaurant-inspections-api && lein uberjar`
-1. Now you just run the application, from the repository root directory, with the following command: `PORT=8080 DATABASE_URL="jdbc:mysql://localhost:3306/DATABASE_HERE?user=USER_HERE&password=PASS_HERE" PRODUCTION=X java -cp target/restaurant-inspections-api.jar clojure.main -m restaurant-inspections-api.core`
-1. Now you can access your the address: http://localhost:8080/list-counties and check if you have a list of some counties and related data!
+1. Now you just run the application, from the repository root directory, with the following command: `PORT=8080 DATABASE_URL="jdbc:mysql://localhost:3306/DATABASE_HERE?user=USER_HERE&password=PASS_HERE" PRODUCTION=X java -jar target/restaurant-inspections-api.jar`. If using the default environmental variables, you can start the application by running `./start.sh` from the project directory.
+1. Now you can access the address: http://localhost:8080/list-counties and check if you have a list of some counties and related data!
 
 PS: You can find a great tutorial here: https://www.digitalocean.com/community/tutorials/how-to-deploy-a-clojure-web-application-on-ubuntu-14-04 --- it teaches you how to deploy Clojure apps on Ubuntu servers and you can replicate the instructions to deploy our project! 
 
