@@ -1,60 +1,54 @@
-# Florida Restaurant Inspections API
+# Florida Restaurant Inspections API (FRIA)
 
 It's an API that provides Florida Restaurant Inspections. 
 
 ## Endpoints
 
-The query parameters for start and end dates are mandatory for all the below sections. 
-(The format of dates are always `YYYY-MM-DD`) 
+### [GET] / - discover all API endpoints
 
-### [GET] /district/:id - Select by District
+### [GET] /counties - display all counties
 
-http://198.199.73.168/fra/district/D2?startDate=2016-07-01&endDate=2016-07-10
+Example: http://45.55.191.140/counties
 
-*Check the [/list-counties](#list-counties---list-districts-and-county) for a list of available districts.* As of August, 2016, Miami-Dade and Monroe County has a `district` value of `D1` while Broward and West Palm Beach has a `district` value of `D2`.
+As of August, 2016, Miami-Dade and Monroe County has a `district` value of `D1` while Broward and West Palm Beach has a `district` value of `D2`.
 
-### [GET] /county/:id - Select by County Number
-
-http://198.199.73.168/fra/county/16?startDate=2016-07-01&endDate=2016-07-10
-
-*Check the [/list-counties](#list-counties---list-districts-and-county) for a list of available counties.* As of August, 2016 the following `countynumber` values are assigned to these South Florida counties:
-
+Conties with numbers:
 * Miami-Dade (listed as `Dade`): 23
 * Monroe: 54
 * Broward: 16
 * Palm Beach: 60
 
-### [GET] /name/:name - Select by Business Name
+### [GET] /businesses - list all businesses
 
-http://198.199.73.168/fra/name/*MCDONALD'S*?startDate=2016-07-01&endDate=2016-07-10
-
-_You can use \* as wildcard in the name field._
-
-### [GET] /location/:zips - Select by Location Zip Codes
-
-http://198.199.73.168/fra/location/33127?startDate=2016-07-01&endDate=2016-07-10
-
-Separate multiple zip codes with a comma (see example below)
-
-### [GET] /name/:name/:zips - Select by Business Name and Location Zip Codes
-
-http://198.199.73.168/fra/name/*MCDONALD'S*/32308,33314?startDate=2016-07-01&endDate=2016-07-10
+### [GET] /inspections?businessName=*MCDONALD'S*
 
 _You can use \* as wildcard in the name field._
 
-### [GET] /inspection/:id - Full detailed inspection info for the given Inspection Id
+### [GET] /inspections?zipCodes=33127 - Select by Location Zip Codes
 
-http://198.199.73.168/fra/inspection/5888722
+You may also mix all query parameters for inspections:
 
-_Check the [Violation Codes here](http://www.myfloridalicense.com/dbpr/sto/file_download/layout/public-records-hr.html) - go to the table **Food Service Violations Numbered 1-58**, and check extractions after 2013._
+http://45.55.191.140/inspections?zipCodes=33127,33314?startDate=2016-07-01&endDate=2016-07-10
+
+Discover all possible query parameters by calling /inspections
+
+Separate multiple zip codes with a comma
+
+### [GET] /inspections/:id - Full detailed inspection info for the given Inspection Id
+
+http://45.55.191.140/inspections/5888722
+
+Check the Violation Codes:
+
+### [GET] /violations
+
+Or navigate to
+http://www.myfloridalicense.com/dbpr/sto/file_download/layout/public-records-hr.html
+Go to the table **Food Service Violations Numbered 1-58**, and check extractions after 2013._
+
+Pagination and filtering inspections by startDate and endDate available.
 
 Also see the following descriptions:
 * http://www.myfloridalicense.com/dbpr/hr/inspections/FoodHighPriority.html
 * http://www.myfloridalicense.com/dbpr/hr/inspections/FoodIntermediate.html
 * http://www.myfloridalicense.com/dbpr/hr/inspections/FoodBasic.html
-
-### [GET] /list-counties - List Districts and County
-
-http://198.199.73.168/fra/list-counties
-
-It lists all the Districts and County in the system, and also displays the number of inspections. *The date is not required in this case.*
