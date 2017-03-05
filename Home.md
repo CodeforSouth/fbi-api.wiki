@@ -29,3 +29,17 @@ Also see the following violation descriptions:
 * http://www.myfloridalicense.com/dbpr/hr/inspections/FoodHighPriority.html
 * http://www.myfloridalicense.com/dbpr/hr/inspections/FoodIntermediate.html
 * http://www.myfloridalicense.com/dbpr/hr/inspections/FoodBasic.html
+
+
+Deploying docs:
+
+from gh-pages branch
+
+1) Run server
+2) Navigate to /api-docs
+3) grab swagger url on top of page
+4) curl -O swagger-url to root of project, replacing previous swagger.json
+5) cd into fbi-api-docs
+6) ./swagger2slate.phar convert ../swagger.json -o source/index.html.md
+7) can modify output in source/index.html.md, etc
+8) ./deploy.sh
