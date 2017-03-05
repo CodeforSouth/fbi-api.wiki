@@ -1,8 +1,8 @@
-# Florida Restaurant Inspections API (FRIA)
+# Florida Business Inspections API (FBI-API)
 
-API that provides Florida Restaurant Inspections Records 
+API that provides Florida Business Inspections Records 
 
-API use documentation at: http://codefor.miami/restaurant-inspections-api
+API use documentation at: http://codefor.miami/fbi-api
 
 Miami-Dade and Monroe County has a `district` value of `D1` while Broward and West Palm Beach has a `district` value of `D2`.
 
