@@ -15,7 +15,9 @@ For questions 4-6, we’re basically trying to find a target audience for the da
 Seen multiple sources for violations descriptions after 2009/2013. Which one should we use: http://www.myfloridalicense.com/dbpr/documents/foodviolations2009fc.pdf or http://www.myfloridalicense.com/dbpr/hr/inspections/FoodHighPriority.html ?
 
 For links:
-```http://www.myfloridalicense.com/dbpr/hr/inspections/FoodHighPriority.html, http://www.myfloridalicense.com/dbpr/hr/inspections/FoodIntermediate.html, http://www.myfloridalicense.com/dbpr/hr/inspections/FoodBasic.html```
+http://www.myfloridalicense.com/dbpr/hr/inspections/FoodHighPriority.html
+http://www.myfloridalicense.com/dbpr/hr/inspections/FoodIntermediate.html
+http://www.myfloridalicense.com/dbpr/hr/inspections/FoodBasic.html
 
 , some violations are shown as in multiple “violation levels”. How do we determine which “violation level” is the appropriate for a specific violation if the same violation is shown as both intermediate and high priority? Same applies to basic.. Sometimes a violation is shown in all three description urls above.
 Is there any info whatsoever on actual businesses? Or is all the location info, county number, etc related specifically to a “license”? (trying to figure out if we should remove the concept of businesses, and just use one for a license). This is related to questions #1 and #2
