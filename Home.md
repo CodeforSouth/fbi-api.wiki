@@ -5,10 +5,10 @@ API that provides Florida Business Inspections Records
 API use documentation at: http://codefor.miami/fbi-api
 
 ## Florida Districts Map
-<img src="https://github.com/Code-for-Miami/fbi-api/blob/gh-pages/images/Florida-Districts.gif" width="200">
+<img src="https://github.com/Code-for-Miami/fbi-api/blob/gh-pages/images/Florida-Districts.gif" width="400">
 
 ## Florida Counties Map
-<img src="https://github.com/Code-for-Miami/fbi-api/blob/gh-pages/images/Florida-Counties.gif" width="200">
+<img src="https://github.com/Code-for-Miami/fbi-api/blob/gh-pages/images/Florida-Counties.gif" width="400">
 
 
 
