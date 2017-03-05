@@ -4,6 +4,8 @@ API that provides Florida Business Inspections Records
 
 API use documentation at: http://codefor.miami/fbi-api
 
+![Florida Counties Map](https://github.com/Code-for-Miami/fbi-api/blob/gh-pages/images/Florida-Counties.gif)
+
 Miami-Dade and Monroe County has a `district` value of `D1` while Broward and West Palm Beach has a `district` value of `D2`.
 
 Counties with numbers:
