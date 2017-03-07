@@ -1,0 +1,5 @@
+- We are going to separate Inspections from visits, since conceptually they are different entities.
+- We are going to work in a possible integration of Lodging Licenses with Restaurant Licenses in one table (using the old one)
+    - Questions:
+          - Are there repeated license numbers in different districts or counties?
+          - Are there repeated license numbers in different license type (restaurant, lodging & elevators)?
