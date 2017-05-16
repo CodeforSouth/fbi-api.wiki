@@ -3,8 +3,8 @@
 Follow the below instructions if you want to install the application in your local machine or any server.
 
 1. Install the MySQL database: http://dev.mysql.com/doc/refman/5.7/en/installing.html
-1. Create a database and run the command in our migration.sql file to create the required tables: https://github.com/Code-for-Miami/restaurant-inspections-api/blob/master/etc/data/migration.sql
-1. Populate the table with some sample data: https://github.com/Code-for-Miami/restaurant-inspections-api/blob/master/etc/data/sample-data.sql
+1. Create a database and run the command in our migration.sql file to create the required tables: https://github.com/Code-for-Miami/fbi-api/blob/master/etc/migration.sql
+1. Populate the table with some sample data: https://github.com/Code-for-Miami/fbi-api/blob/master/etc/data/data-dump-sample.sql
 1. Install JRE (Java Runtime Environment): http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html
 1. Install Leiningen (it's the Clojure dependencies manager): http://leiningen.org/
 1. Clone the repo: `git clone https://github.com/Code-for-Miami/restaurant-inspections-api.git`
